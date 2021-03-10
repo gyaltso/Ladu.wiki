@@ -5,7 +5,6 @@
 [Web-based modeling with EMF.cloud](https://www.crowdcast.io/e/cloudtooltime_mar9_21/1)
 
 # Articles - Eclipse Web, LSP, VsCode extensions
-
 [Writing your first VsCode extension](https://code.visualstudio.com/api/get-started/your-first-extension)
 
 [VsCode extension guide](https://code.visualstudio.com/api/extension-guides/overview)
@@ -32,11 +31,20 @@
 
 [integration of an Xtext language in VS Code](https://github.com/TypeFox/languageserver-example)
 
-[]()
-[]()
-[]()
-[]()
-[]()
+[Monaco language client](https://github.com/TypeFox/monaco-languageclient)
+
+[xtext-vscode](https://github.com/TypeFox/xtext-vscode)
+
+[Xtext Visual Studio Code Example](https://github.com/cdietrich/xtext-languageserver-example)
+[Xtext Language server web sockets examples](https://github.com/itemis/xtext-languageserver-example/tree/master/org.xtext.example.mydsl.websockets/src/org/xtext/example/mydsl/websockets)
+
+[Composer Language Server](https://github.com/nmaoez/composer-language-server)
+
+[VsCode Xtext Sprotty example](https://github.com/TypeFox/vscode-xtext-sprotty-example)
+
+[Xtext LSP Workshop](https://github.com/svenefftinge/xtext-lsp-workshop)
+
+[TOSCA YAML LSP](https://github.com/gyaltso/tosca-yaml-lsp)
 
 # Misc
 [Xtext general tutorials](https://goto40.github.io/self-dsl/xtext_deploy_command_line/)
